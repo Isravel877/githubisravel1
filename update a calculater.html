@@ -1,0 +1,101 @@
+<html>
+<head>
+  <title>calculater</title>
+  <style>
+    body{
+      font-family: arial;
+      text-align: center;
+      margin-top:center;
+    }
+  </style>
+</head>
+<body>
+  
+  <h1>Calculater</h1>
+  <p>
+  <button onclick="
+    calculation+='1';
+    updateCalulation()
+    
+  ">1</button>
+
+  <button onclick="
+    calculation+='2';
+       updateCalulation()
+  ">2</button>
+
+  <button onclick="
+    calculation+='3';
+      updateCalulation()
+  ">3</button>
+
+  </p>
+
+  <p>
+    
+  <button onclick="
+    calculation+='4';
+       updateCalulation()
+  ">4</button>
+
+  <button onclick="
+    calculation+='5';
+       updateCalulation()
+  ">5</button>
+
+  <button onclick="
+    calculation+='6';
+       updateCalulation()
+  ">6</button>
+
+  </p>
+
+  <p>
+    
+  <button onclick="
+    calculation+='7';
+      updateCalulation()
+  ">7</button>
+
+  <button onclick="
+    calculation+='8'; 
+      updateCalulation()
+  ">8</button>
+
+  <button onclick="
+    calculation+='9';   
+    updateCalulation()
+  ">9</button>
+
+  </p>
+
+  <p>
+  <button onclick="
+    calculation+='+'
+      updateCalulation()
+  ">+</button>
+
+  <button onclick="
+  calculation=eval(calculation);
+     updateCalulation()
+  ">=</button>
+  <h4>result</h4>
+  <p class="result"></p>
+
+</p>
+<script>
+
+  let calculation='';
+  function updateCalulation(){
+    console.log(calculation);
+    
+  let result=document.querySelector(".result")
+   result.innerHTML=calculation
+
+
+
+  }
+
+</script>
+</body>
+</html>
